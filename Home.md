@@ -23,5 +23,6 @@ Plugins por individual:
 - [Multiverse-core](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
 - [PermissionsEX](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins) (PEX)
 - [SkinsRestorer](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
-- [iZone](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
+- [SuperLogin](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
+
 
