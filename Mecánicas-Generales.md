@@ -48,9 +48,15 @@ Este plugin se encarga del aspecto más basico en cuanto a acciones dentro de un
 
 > ChunkClaim
 
-1. `/chunk claim` : 
-2. `/chunk unclaim` : 
-3. `/chunk acces <player>` : 
+Este plugin se encarga de la protección de zonas por parte de los jugadores.
+
+(podéis consultar todos los comandos [aquí](https://github.com/cjburkey01/ClaimChunk/wiki/Command-and-Permission-Reference), yo solo pondré los básicos y activados en el servidor, admito sugeréncias):
+
+**_Recomiendo pulsar F3 + G para mostrar los Chunks y saber en que zona vas a aplicar los comandos de abajo, dispones de 10 chunks._** Si esto no te funciona actualiza la versión de Minecraft a una más reciente
+
+1. `/chunk claim` : Hazte con el chunk en el que estás situado en ese momento, nadie más podrá romper nada tuyo ni robarte dentro de esa zona.
+2. `/chunk unclaim` : Si no quieres una zona que es tuya, utiliza este comando para deshacerte de chunk 
+3. `/chunk acces <player>` : Si quieres darle permiso a un amigo para que también pueda editar tu zona utiliza este comando.
 
 
 
