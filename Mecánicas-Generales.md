@@ -6,7 +6,6 @@ Cuando reaparezcáis, ya sea por conectaros, por poner /spawn, /warp o cualquier
 
 - [Primer Spawn](#primerspawn)
 - [Plugins Básicos](#pluginsbasicos) (comandos)
-- [Objetos/Bloques](#objetosbloques)
 - [Edificios/Lugares](#edificioslugares)
 - [Carteles](#carteles)
 
@@ -15,12 +14,6 @@ Cuando reaparezcáis, ya sea por conectaros, por poner /spawn, /warp o cualquier
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-
-
-
 
 ## <a name="primerspawn"></a>Primer Spawn
 
@@ -86,14 +79,14 @@ Este plugin se encarga de la protección de zonas por parte de los jugadores.
 
 
 
-## <a name="objetosbloques"></a>Objetos/Bloques
-
-### <a name="mesa"></a>Mesa de encantamientos
-### <a name="yunque"></a>Yunque
-
 ## <a name="edificioslugares"></a>Edificios/Lugares
+
+
 
 ### <a name="tienda"></a>Tienda
 * Pendiente
- 
+### <a name="mesa"></a>Mesa de encantamientos
+### <a name="yunque"></a>Yunque
+
+
 ### <a name="carteles"></a>Carteles
