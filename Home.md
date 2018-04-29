@@ -19,9 +19,9 @@
 
 Plugins por individual:
 
-- [LaggRemover]()
-- [Multiverse-core]()
-- [PermissionsEX]() (PEX)
-- [SkinsRestorer]()
-- [iZone]()
+- [LaggRemover](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
+- [Multiverse-core](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
+- [PermissionsEX](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins) (PEX)
+- [SkinsRestorer](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
+- [iZone](https://github.com/Kakashicolchon/ServerMCJ/wiki/Otros-Plugins)
 
