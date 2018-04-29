@@ -1,5 +1,8 @@
 # Otros plugins / mecánicas
 
+* Pendiente
+
+
 
 LaggRemover
 Multiverse-core
