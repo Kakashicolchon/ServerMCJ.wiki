@@ -20,7 +20,10 @@ _**Dicho esto podemos empezar con la sección de comandos básicos que puedes ut
 
 ## Plugins Básicos
 
-> EssentialsX
+<br>
+
+> ### EssentialsX
+--------------
 
 Este plugin se encarga del aspecto más basico en cuanto a acciones dentro de un servidor multijugador, seguro que muchos de estos comandos ya los habéis hecho servir en algun momento u otro (podéis consultar todos los comandos [aquí](https://essinfo.xeya.me/commands.php), yo solo pondré los básicos y activados en el servidor, admito sugeréncias):
 
@@ -46,8 +49,10 @@ Este plugin se encarga del aspecto más basico en cuanto a acciones dentro de un
 18. `/warp` o `/warps` : Investiga cuáles son las zonas disponibles para viajar (En el spawn el cartel "Zona1" también puedes ir a la misma zona desde cualquier lugar escribiendo `/warp Zona1`.
 19. `/workbench` : Abre una mesa de crafteo o fabricación en cualquier momento y lugar con este comando
 
-> ChunkClaim
+<br>
 
+> ### ChunkClaim
+--------------
 Este plugin se encarga de la protección de zonas por parte de los jugadores.
 
 (podéis consultar todos los comandos [aquí](https://github.com/cjburkey01/ClaimChunk/wiki/Command-and-Permission-Reference), yo solo pondré los básicos y activados en el servidor, admito sugeréncias):
