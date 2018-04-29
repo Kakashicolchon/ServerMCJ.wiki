@@ -12,6 +12,51 @@ En el zona del Spawn encontraréis varios carteles útiles en la planta 0 de la 
 Fuera de la casa encontraréis una zona donde, podréis escoger hacia donde ir para empezar vuestra aventura, yendo recto dede la salida de la casa encontraréis 2 carteles que os harán TP a zonas distintas del mundo, cuando estéis allí deberéis alejados(alejaos, alejaros) un poco para poder construir.
 
 
+***
+
+<br>
+
+_**Dicho esto podemos empezar con la sección de comandos básicos que puedes utilizar para jugar:**_
+
+## Plugins Básicos
+
+> EssentialsX
+
+Este plugin se encarga del aspecto más basico en cuanto a acciones dentro de un servidor multijugador, seguro que muchos de estos comandos ya los habéis hecho servir en algun momento u otro (podéis consultar todos los comandos [aquí](https://essinfo.xeya.me/commands.php), yo solo pondré los básicos y activados en el servidor, admito sugeréncias):
+
+1. `/spawn` : Sirve para volver al punto de reaparición, a la zona inicial.
+
+2. `/afk` : Sirve para indicar que vas a estar "Away from Keyboard", alejado del teclado, es decir, que quieres notificar a los demás que no vas a estar atento al juego. Este comando se activa automáticamente cuando pasan 10 minutos pero no te expulsa del servidor.
+
+3. `/back` : Vuelve a la posición anterior, antes de un Teletransporte o vuelve donde moriste la última vez.
+4. `/balance` o `/money` : Abre tu cartera y mira cuánto dinero tienes.
+5. `/sethome` : Establece una posición para tu casa a la cual podrás volver con el comando /home.
+6. `/home` : Vuelve a tu casa
+7. `/delhome` : Elimina la posición de tu casa para ponerla en otro lugar
+8. `/ignore <player>` : Ignora el chat de alguien si te está molestando
+9. `/help` : pide ayuda al servidor sobre qué comandos puedes ejecutar.
+10. `/helpop` : Envia un mensaje a los administradores que no puede leer nadie más, normalmente se utiliza para pedir ayuda.
+11. `/worth` : Investiga el valor del objeto que tienes en la mano
+12. `/info` : Herramienta que se pone en tu mano vacía con la que, al hacer click derecho en un bloque, te da información del mismo
+13. `/kit <kit>` o `/kits` : informate sobre qué kits están disponibles y pide el tuyo, por ejemplo `/kit tools` 
+14. `/msg <player>` :  Envía un mensaje privado a un jugador.
+15. `/pay <cantidad> <player>` : Paga la cantidad que quieras (y tengas) de dinero a un jugador. 
+16. `/tpa` , `/tpaccept` , `/tpdeny` : Sistema de teletransporte patentado, usa `/tpa <player>` para pedir una solicitud de teletransporte a un jugador, él o ella deberá de acceptar o rechazar con los otros 2 comandos.
+17. `/tpahere <player>` : Píde a un jugador que se haga TP a tu posición. 
+18. `/warp` o `/warps` : Investiga cuáles son las zonas disponibles para viajar (En el spawn el cartel "Zona1" también puedes ir a la misma zona desde cualquier lugar escribiendo `/warp Zona1`.
+19. `/workbench` : Abre una mesa de crafteo o fabricación en cualquier momento y lugar con este comando
+
+> ChunkClaim
+
+1. `/chunk claim` : 
+2. `/chunk unclaim` : 
+3. `/chunk acces <player>` : 
+
+
+
+
+
+
 ## Objetos/Bloques
 
 ### <a name="mesa"></a>Mesa de encantamientos
@@ -23,10 +68,3 @@ Fuera de la casa encontraréis una zona donde, podréis escoger hacia donde ir p
 * Pendiente
  
 ### Carteles
-
-
-##Plugins Básicos
-
-EssentialsX
-
-ChunkClaim
