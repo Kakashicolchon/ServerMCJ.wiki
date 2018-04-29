@@ -17,6 +17,9 @@ Cuando reaparezcáis, ya sea por conectaros, por poner /spawn, /warp o cualquier
 
 ## <a name="primerspawn"></a>Primer Spawn
 
+### Antes que nada registrados (registraros) con `/register <contraseña> <RepetirContraseña>`. 
+### Las próximas veces que entréis tendréis que iniciar sesión con `/login <contraseña>`.
+
 Os encontraréis en una casa teóricamente Vikinga, ese será vuestro `/spawn`, cada vez que queráis volver ahí utilizaréis ese comando, pero, ¿Por que querríais volver al spawn? Muy sencillo, o habéis perdido una pelea y os teletransportará automáticamente o necesitáis ir a la [tienda](#tienda), a la [Mesa de encantamientos](#mesa) , a[ reparar algunas cosillas](#yunque)...
 
 En el zona del Spawn encontraréis varios carteles útiles en la planta 0 de la casa, recomiendo que os los leáis, pueden veniros bien en algunas situaciones. 
