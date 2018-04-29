@@ -86,7 +86,8 @@ Este plugin se encarga de la protección de zonas por parte de los jugadores.
 ### <a name="tienda"></a>Tienda
 * Pendiente
 ### <a name="mesa"></a>Mesa de encantamientos
+* Pendiente
 ### <a name="yunque"></a>Yunque
-
-
+* Pendiente
 ### <a name="carteles"></a>Carteles
+* Pendiente
