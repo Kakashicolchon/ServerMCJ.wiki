@@ -22,7 +22,7 @@ Cuando reaparezcáis, ya sea por conectaros, por poner /spawn, /warp o cualquier
 
 
 
-## Primer Spawn
+## <a name="primerspawn"></a>Primer Spawn
 
 Os encontraréis en una casa teóricamente Vikinga, ese será vuestro `/spawn`, cada vez que queráis volver ahí utilizaréis ese comando, pero, ¿Por que querríais volver al spawn? Muy sencillo, o habéis perdido una pelea y os teletransportará automáticamente o necesitáis ir a la [tienda](#tienda), a la [Mesa de encantamientos](#mesa) , a[ reparar algunas cosillas](#yunque)...
 
@@ -36,7 +36,7 @@ Fuera de la casa encontraréis una zona donde, podréis escoger hacia donde ir p
 
 _**Dicho esto podemos empezar con la sección de comandos básicos que puedes utilizar para jugar:**_
 
-## Plugins Básicos
+## <a name="pluginsbasicos"></a>Plugins Básicos
 
 <br>
 
@@ -86,14 +86,14 @@ Este plugin se encarga de la protección de zonas por parte de los jugadores.
 
 
 
-## Objetos/Bloques
+## <a name="objetosbloques"></a>Objetos/Bloques
 
 ### <a name="mesa"></a>Mesa de encantamientos
 ### <a name="yunque"></a>Yunque
 
-## Edificios/Lugares
+## <a name="edificioslugares"></a>Edificios/Lugares
 
-### <a name="tineda"></a>Tienda
+### <a name="tienda"></a>Tienda
 * Pendiente
  
-### Carteles
+### <a name="carteles"></a>Carteles
