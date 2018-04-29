@@ -64,7 +64,7 @@ Este plugin se encarga del aspecto más basico en cuanto a acciones dentro de un
 
 > ### ChunkClaim
 --------------
-Este plugin se encarga de la protección de zonas por parte de los jugadores.
+Este plugin se encarga de la protección de zonas por parte de los jugadores. *_El mundo se irá reseteando conforme se necesite, las propiedades se borrarán._*
 
 (podéis consultar todos los comandos [aquí](https://github.com/cjburkey01/ClaimChunk/wiki/Command-and-Permission-Reference), yo solo pondré los básicos y activados en el servidor, admito sugeréncias):
 
