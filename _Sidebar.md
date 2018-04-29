@@ -1,30 +1,11 @@
-# Overview
+# Introducción
 [[Home]]
 
-[[Browser benefits]]
+# Conceptos generáles
+[[Mecánicas-Generales]]
 
-[[Features]]
+[[Economía]]
 
-[[Examples]]
+# Otros
 
-# Test design
-[[Interfaces]]
-
-[[XML specification]]
-
-[[Test_create tool]]
-
-[[Pooling tests]]
-
-# Running a test
-[[Local test]]
-
-[[Remote test]]
-
-[[Sample rate]]
-
-# Other
-
-[[Analysis and diagnostics]]
-
-[[Troubleshooting]]
+[[Otros-Plugins]]
