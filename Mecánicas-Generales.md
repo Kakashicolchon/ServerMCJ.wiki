@@ -104,7 +104,7 @@ En algunos sitios os encontraréis con carteles como este, si hacéis click dere
 
 </center>
 
-Como punto importante estan los carteles [Warp], que os teletransportarán a un sitio en concreto;
+Como punto importante estan los carteles [Warp], que os teletransportarán a un sitio en concreto.
 
 <center>
 
