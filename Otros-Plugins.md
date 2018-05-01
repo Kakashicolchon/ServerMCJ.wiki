@@ -3,9 +3,14 @@
 * Pendiente
 
 
-
-LaggRemover
-Multiverse-core
-PermissionsEX (PEX)
-SkinsRestorer
-iZone
+## Authme Reloaded
+## LaggRemover
+## Multiverse-core
+## PermissionsEX (PEX)
+## SkinsRestorer
+## iZone
+## Colored Tags
+## ResourcePackDownloader
+## TreeAssist
+## WorldEdit / WorldGuard
+##
