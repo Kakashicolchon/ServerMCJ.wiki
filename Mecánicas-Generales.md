@@ -97,11 +97,20 @@ Este plugin se encarga de la protección de zonas por parte de los jugadores. *_
 ### <a name="carteles"></a>Carteles
 
 En algunos sitios os encontraréis con carteles como este, si hacéis click derecho en ellos ocurrirá algo, en este caso si en el mundo en el que os encontráis llueve, podéis hacer que deje de llover. Hay otros carteles que os pueden curar, dar objetos, etc.
-<a href="https://imgur.com/0JwcR3j"><img src="https://i.imgur.com/0JwcR3j.png" title="source: imgur.com" /></a>
+
+<center>
+
+<a href="https://imgur.com/0JwcR3j"><img src="https://i.imgur.com/0JwcR3jm.png" title="source: imgur.com" /></a>
+
+</center>
 
 Como punto importante estan los carteles [Warp], que os teletransportarán a un sitio en concreto;
-<a href="https://imgur.com/qelykde"><img src="https://i.imgur.com/qelykde.png" title="source: imgur.com" /></a>
 
+<center>
+
+<a href="https://imgur.com/qelykde"><img src="https://i.imgur.com/qelykdem.png" title="source: imgur.com" /></a>
+
+</center>
 Este cartel se encuentra en el spawn y sirve para haceros un TP a otro mundo para comenzar vuestra aventura.
 
 
