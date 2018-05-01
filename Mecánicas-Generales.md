@@ -94,7 +94,7 @@ Este plugin se encarga de la protección de zonas por parte de los jugadores. *_
 * Pendiente
 ### <a name="yunque"></a>Yunque
 * Pendiente
-### <a name="carteles"></a>Carteles
+## <a name="carteles"></a>Carteles
 
 En algunos sitios os encontraréis con carteles como este, si hacéis click derecho en ellos ocurrirá algo, en este caso si en el mundo en el que os encontráis llueve, podéis hacer que deje de llover. Hay otros carteles que os pueden curar, dar objetos, etc.
 
