@@ -24,9 +24,6 @@ Comandos disponibles:
 ## Colored Tags
 
 Este plugin permite ver los rangos de cada jugador en su Nickname.
-## ResourcePackDownloader
-
-Plugin que permite la descarga de un Paquete de recursos (el recomendado para el servidor)
 ## TreeAssist
 
 Con este plugin solo hará falta romper un bloque de cada arbol para que te de todos sus recursos y se auto replante
